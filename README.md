@@ -40,7 +40,11 @@ Keys and options are stored in `BepInEx/config/friction.modpack.cfg`.
 
 ## Install
 
-Install BepInEx 5 (x64), then copy `FrictionModKit.dll` and, optionally, `FrictionModPack.dll` to `BepInEx/plugins`. Copy the files in `songs` to `BepInEx/songs` for the menu music. Delete them to uninstall.
+1. Extract [BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) into the Friction folder, next to `Friction.exe`.
+2. Extract the Slipstream zip from the [latest release](https://github.com/Cat-things/slipstream/releases/latest) into the same folder.
+3. Start the game and press **F1**.
+
+To uninstall, delete `FrictionModKit.dll` and `FrictionModPack.dll` from `BepInEx/plugins`. The mod pack is optional; the kit works without it.
 
 ## Build and test
 
@@ -59,3 +63,7 @@ Reference `FrictionModKit.dll` and add `[BepInDependency("friction.modkit")]` to
     ModMenu.AddSection("My mod", () => myToggle = GUILayout.Toggle(myToggle, " Do the thing"));
 
 Call `ScoreGuard.MarkModded()` whenever the mod changes offline gameplay.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Slipstream is an unofficial fan project and is not affiliated with the developers of Friction.

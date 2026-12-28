@@ -4,6 +4,8 @@
     <LangVersion>latest</LangVersion>
     <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Friction</GameDir>
     <Managed>$(GameDir)\Friction_Data\Managed</Managed>
+    <!-- Keeps local build paths out of released files. -->
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>
